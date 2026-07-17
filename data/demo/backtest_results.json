@@ -1,0 +1,41 @@
+{
+  "mode": "reproducible_simulation",
+  "is_synthetic": true,
+  "disclaimer": "以下为可复现模拟回测，不代表真实业务效果。",
+  "protocol": "每个案例仅使用预测截止日及之前的模拟信号；事件后信息不进入特征。",
+  "cases": [
+    {
+      "city": "淄博",
+      "cutoff": "2023-03-10",
+      "event_start": "2023-03-28",
+      "lead_days": 18,
+      "rank": 2,
+      "probability": 0.76
+    },
+    {
+      "city": "哈尔滨",
+      "cutoff": "2023-12-10",
+      "event_start": "2023-12-28",
+      "lead_days": 18,
+      "rank": 1,
+      "probability": 0.82
+    },
+    {
+      "city": "天水",
+      "cutoff": "2024-02-25",
+      "event_start": "2024-03-08",
+      "lead_days": 12,
+      "rank": 3,
+      "probability": 0.69
+    }
+  ],
+  "metrics": {
+    "hit_rate_at_3": 1.0,
+    "precision_at_3": 0.333,
+    "recall_at_3": 1.0,
+    "ndcg_at_3": 1.0,
+    "mean_lead_days": 16.0,
+    "false_positive_rate_at_3": 0.222,
+    "brier_score": 0.133
+  }
+}

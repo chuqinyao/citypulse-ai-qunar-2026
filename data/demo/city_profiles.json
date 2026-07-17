@@ -1,0 +1,98 @@
+[
+  {
+    "city_id": "yanji",
+    "city_name": "延吉",
+    "province": "吉林",
+    "tagline": "边境风味与朝鲜族文化",
+    "baseline_popularity": 18,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "rongcheng",
+    "city_name": "荣成",
+    "province": "山东",
+    "tagline": "海岸慢游与渔家体验",
+    "baseline_popularity": 16,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "mangshi",
+    "city_name": "芒市",
+    "province": "云南",
+    "tagline": "热带小城与民族美食",
+    "baseline_popularity": 24,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "jingdezhen",
+    "city_name": "景德镇",
+    "province": "江西",
+    "tagline": "陶瓷青年创作与夜游",
+    "baseline_popularity": 32,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "anji",
+    "city_name": "安吉",
+    "province": "浙江",
+    "tagline": "竹海度假与县域生活方式",
+    "baseline_popularity": 35,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "liuzhou",
+    "city_name": "柳州",
+    "province": "广西",
+    "tagline": "工业城市与地方味觉",
+    "baseline_popularity": 46,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "kaifeng",
+    "city_name": "开封",
+    "province": "河南",
+    "tagline": "宋韵夜游与市井美食",
+    "baseline_popularity": 52,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "xuancheng",
+    "city_name": "宣城",
+    "province": "安徽",
+    "tagline": "山水诗意与皖南周末游",
+    "baseline_popularity": 14,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "dunhuang",
+    "city_name": "敦煌",
+    "province": "甘肃",
+    "tagline": "丝路文化与大漠季节景观",
+    "baseline_popularity": 61,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "chizhou",
+    "city_name": "池州",
+    "province": "安徽",
+    "tagline": "生态山水与轻度假",
+    "baseline_popularity": 12,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "jiangyou",
+    "city_name": "江油",
+    "province": "四川",
+    "tagline": "诗歌文化与川味小城",
+    "baseline_popularity": 15,
+    "is_synthetic": true
+  },
+  {
+    "city_id": "quanzhou",
+    "city_name": "泉州",
+    "province": "福建",
+    "tagline": "世遗街巷与闽南文化",
+    "baseline_popularity": 66,
+    "is_synthetic": true
+  }
+]
