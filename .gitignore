@@ -15,4 +15,4 @@ data/processed/*
 !data/processed/.gitkeep
 tmp/
 *.log
-
+*.tsbuildinfo
